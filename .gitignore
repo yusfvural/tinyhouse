@@ -1,0 +1,8 @@
+/src/.env
+/src/.env.bak
+/src/.env.example.bak
+/src/node_modules/
+/src/vendor/
+/src/.phpunit.result.cache
+.DS_Store
+Thumbs.db
